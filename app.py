@@ -56,5 +56,24 @@ def submit():
 def success():
       return render_template('success.html')
 
+@app.route('/submittodoitem', methods=['POST'])
+def submit_todo_item():
+
+    data = request.get_json()
+
+    itemName = data.get('itemName')
+    itemDescription = data.get('itemDescription')
+
+    todo_collection = db["todo_items"]
+
+    todo_collection.insert_one({
+        "itemName": itemName,
+        "itemDescription": itemDescription
+    })
+
+    return jsonify({
+        "message": "To-Do item saved successfully"
+    }), 201
+
 if __name__=='__main__':
     app.run(debug=True)
