@@ -1,14 +1,19 @@
 [
-    [
+	[
     {
         "id": 1,
-        "name": "Python",
-        "description": "Learn Python programming"
+        "name": "Learn Flask",
+        "description": "Understand Flask basics"
     },
     {
         "id": 2,
-        "name": "Docker",
-        "description": "Learn Docker containers"
+        "name": "Learn Git",
+        "description": "Understand Git branching and merging"
+    },
+    {
+        "id": 3,
+        "name": "Learn MongoDB",
+        "description": "Understand database integration"
     }
 ]
 ]
