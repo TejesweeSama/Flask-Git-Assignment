@@ -1,7 +1,19 @@
 [
+	[
     {
-        "id" : 1,
-        "name" : "Teju",
-        "role" : "DevOps Engineer"
+        "id": 1,
+        "name": "Learn Flask",
+        "description": "Understand Flask basics"
+    },
+    {
+        "id": 2,
+        "name": "Learn Git",
+        "description": "Understand Git branching and merging"
+    },
+    {
+        "id": 3,
+        "name": "Learn MongoDB",
+        "description": "Understand database integration"
     }
+]
 ]
