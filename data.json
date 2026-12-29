@@ -1,5 +1,5 @@
 [
-	[
+	
     {
         "id": 1,
         "name": "Learn Flask",
@@ -15,5 +15,5 @@
         "name": "Learn MongoDB",
         "description": "Understand database integration"
     }
-]
+
 ]
