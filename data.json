@@ -1,7 +1,14 @@
 [
+    [
     {
-        "id" : 1,
-        "name" : "Teju",
-        "role" : "DevOps Engineer"
+        "id": 1,
+        "name": "Python",
+        "description": "Learn Python programming"
+    },
+    {
+        "id": 2,
+        "name": "Docker",
+        "description": "Learn Docker containers"
     }
+]
 ]
