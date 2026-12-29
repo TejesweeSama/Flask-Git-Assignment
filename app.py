@@ -23,6 +23,10 @@ def api():
             data = json.load(file)
             return jsonify(data)
 
+@app.route('/todo')
+def todo():
+    return render_template('todo.html')
+
 @app.route('/')
 def home():
     return render_template('index.html')
